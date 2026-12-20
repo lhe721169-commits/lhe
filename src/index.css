@@ -110,3 +110,37 @@ button,input,textarea{font:inherit}button{cursor:pointer;-webkit-tap-highlight-c
 .homebar{position:absolute;z-index:13;bottom:7px;left:50%;transform:translateX(-50%);width:112px;height:4px;border-radius:8px;background:white;opacity:.95;cursor:pointer}
 .footnote{text-align:center;color:#a6a3b3;font-size:11px;line-height:1.5;margin:0}
 @media(max-height:720px){.device{min-height:550px;height:calc(100dvh - 32px)}.clock{font-size:66px}.widgets>div{min-height:84px}.appIcon i{width:47px;height:47px}.appgrid{gap:14px 7px}.unlock{bottom:13px}.keys{gap:6px 12px}.keys button{height:43px}}
+
+
+/* Mint green refresh: soft iOS-inspired palette */
+:root{color-scheme:light}
+body{background:radial-gradient(ellipse at 50% 0%,#d9f7eb 0%,#b8ead8 38%,#effbf5 78%,#f7fffb 100%);color:#163c34}
+.device{border-color:#a8cfc1;background:#0e2926;box-shadow:0 30px 85px #315f5033,inset 0 0 0 1px #ffffffa8,0 0 0 1px #789d91}
+.wallpaper{background:radial-gradient(ellipse at 48% 8%,#d9fff0 0%,transparent 34%),radial-gradient(ellipse at 5% 45%,#85d9bd 0%,transparent 37%),radial-gradient(ellipse at 94% 70%,#4ba88d 0%,transparent 39%),linear-gradient(155deg,#b7f0d9 0%,#69c7a6 42%,#246d5c 76%,#153e37 100%)}
+.wallpaper:before{background:linear-gradient(145deg,#effff622 0%,#b5f4db4a 19%,#367f6c55 43%,#0b302955 64%,#d7fff02a 84%);box-shadow:inset 0 2px 26px #dffff033}
+.wallpaper:after{background:linear-gradient(145deg,#f2fff044,#6cc9a733 35%,#174f4220 65%,transparent)}
+.wallpaper.homewall{background:radial-gradient(ellipse at 75% 18%,#d5fff0 0%,transparent 34%),radial-gradient(ellipse at 18% 54%,#71c8a8 0%,transparent 36%),radial-gradient(ellipse at 80% 75%,#316e60 0%,transparent 36%),linear-gradient(155deg,#c1f4df,#5bb797 48%,#173f37 100%)}
+.wallpaper.homewall:before{background:linear-gradient(140deg,#edfff52b,#9be4c21c 28%,#102f2aaa 58%,#4e9b7b30)}
+.wallpaper.homewall:after{background:linear-gradient(150deg,#d9fff03a,#5aab8b20,transparent)}
+.widgets>div{background:linear-gradient(145deg,#f2fff0a8,#e4fff04a);border-color:#eafff0a0;box-shadow:inset 0 1px 0 #ffffff70,0 4px 16px #0e4a3920}
+.widgets small,.widgets span{color:#f4fff9}
+.appLayer{background:#f1faf6;color:#183b33}
+.appLayer header{background:#f6fcf9;border-bottom-color:#dcefe6}
+.appLayer header button{color:#16866a}
+.friend{border-bottom-color:#dceee6}
+.friend i{background:linear-gradient(145deg,#d9f8e9,#a5dfca);color:#245b4b}
+.day{background:#dcefe7;color:#477466}
+.msg.mine>div{background:#bcebd7;color:#174a3c}
+.composer{background:#f1faf6}
+.composer button{background:#58bd96;color:#fff}
+.composer input:focus,.search:focus{outline:2px solid #83d7b6;border-color:#83d7b6}
+.searchrow{border-bottom-color:#dceee6}
+.naver{color:#15966e}
+.photos div{background:linear-gradient(135deg,#b8efd9,#68c3a1,#e4fff1)}
+.postart{background:linear-gradient(135deg,#b5ead5,#347d68 55%,#d6f4e6)}
+.calendar-grid .selected{background:#54b995;color:#fff}
+.calendar-event{background:#e5f5ed}
+.unlock{background:linear-gradient(180deg,transparent,#082b25a8 35%,#082b25d9)}
+.keys button{background:#d9f7e72b;border-color:#eafff044}
+.keys button:active{background:#a5e8cb77}
+.footnote{color:#477467}
