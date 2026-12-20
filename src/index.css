@@ -110,3 +110,33 @@ button,input,textarea{font:inherit}button{cursor:pointer;-webkit-tap-highlight-c
 .homebar{position:absolute;z-index:13;bottom:7px;left:50%;transform:translateX(-50%);width:112px;height:4px;border-radius:8px;background:white;opacity:.95;cursor:pointer}
 .footnote{text-align:center;color:#a6a3b3;font-size:11px;line-height:1.5;margin:0}
 @media(max-height:720px){.device{min-height:550px;height:calc(100dvh - 32px)}.clock{font-size:66px}.widgets>div{min-height:84px}.appIcon i{width:47px;height:47px}.appgrid{gap:14px 7px}.unlock{bottom:13px}.keys{gap:6px 12px}.keys button{height:43px}}
+
+/* iOS 26 Liquid Glass-inspired visual layer */
+.device{border-radius:48px;border-color:#303137;box-shadow:0 35px 100px #000d,inset 0 0 0 1px #ffffff72,0 0 0 1px #777}
+.island{width:126px;height:34px;border-radius:22px}
+.widgets>div{background:linear-gradient(145deg,#ffffff38,#ffffff0d);border:1px solid #ffffff45;box-shadow:inset 0 1px 0 #ffffff42,0 8px 22px #0003}
+.dock{background:linear-gradient(135deg,#ffffff43,#ffffff1c);border:1px solid #ffffff48;box-shadow:inset 0 1px 0 #ffffff55,0 8px 24px #0003}
+.appIcon i{border-radius:16px;position:relative;box-shadow:0 5px 14px #0005,inset 0 1px 0 #ffffff9c,inset 0 -1px 0 #0002}
+.appIcon i:after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(145deg,#ffffff35,transparent 52%);pointer-events:none}
+.appgrid{gap:12px 7px;align-content:start;overflow:auto;scrollbar-width:none;padding-bottom:8px}
+.appgrid::-webkit-scrollbar{display:none}
+.appIcon:nth-child(10) i{background:linear-gradient(145deg,#29292d,#050506)!important;color:#fff}
+.appIcon:nth-child(11) i{background:linear-gradient(145deg,#a8c5ff,#4774d7)!important;color:#fff}
+.appIcon:nth-child(12) i{background:#fff!important;color:#e64e55!important;font-size:18px;font-weight:800}
+.appIcon:nth-child(13) i{background:linear-gradient(145deg,#70e58c,#20b75a)!important;color:#fff}
+.appIcon:nth-child(14) i{background:linear-gradient(145deg,#f7fbff,#a9d9ff)!important;color:#1685dc}
+.appIcon:nth-child(15) i{background:linear-gradient(145deg,#a5a7ae,#53565f)!important;color:#fff}
+.appIcon:nth-child(16) i{background:linear-gradient(145deg,#ff9fc0,#d92d70)!important;color:#fff}
+.appIcon:nth-child(17) i{background:linear-gradient(145deg,#c8f2d4,#e7f4e9)!important;color:#268a55}
+.appIcon:nth-child(18) i{background:linear-gradient(145deg,#59b9ff,#0875d8)!important;color:#fff}
+.safari-address{border-radius:18px;background:#e5e5eb;padding:12px 15px;color:#555;text-align:center;margin:4px 0 24px}
+.settings-profile{display:flex;align-items:center;gap:12px;background:#fff;border-radius:16px;padding:14px;margin-bottom:14px}
+.settings-profile i{width:45px;height:45px;border-radius:50%;display:grid;place-items:center;background:#ddd;color:#555;font-style:normal;font-size:20px}
+.settings-profile span{display:flex;flex-direction:column;gap:4px}.settings-profile small{color:#888;font-size:11px}
+.setting-row{width:100%;display:block;text-align:left;padding:13px 10px;background:#fff;border:0;border-bottom:1px solid #eee;color:#222;font-size:13px}
+.setting-row em{float:right;color:#aaa;font-style:normal}
+.music-art{height:230px;margin:30px 12px 20px;border-radius:18px;background:linear-gradient(145deg,#e9a8cb,#493d70 55%,#111827);display:grid;place-items:center;color:#fff;font-size:88px}
+.music-controls{display:flex;justify-content:center;gap:30px;margin:24px}.music-controls button{border:0;border-radius:50%;width:48px;height:48px;background:#222;color:#fff;font-size:19px}
+.map-placeholder{height:330px;border-radius:18px;background:linear-gradient(30deg,#dbe9d9 25%,#f5f0dc 25% 50%,#dce9d8 50% 75%,#f5f0dc 75%);background-size:55px 55px;display:flex;align-items:center;justify-content:center;flex-direction:column;color:#526b56;gap:8px}
+.map-placeholder span{font-size:44px}.map-placeholder small{font-size:11px}
+@media(max-height:720px){.appgrid{gap:9px 7px}.appIcon i{width:45px;height:45px}.appIcon span{font-size:9px}}
